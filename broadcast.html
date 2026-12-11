@@ -107,6 +107,8 @@ button{font:inherit;color:inherit}
 .lh b{color:var(--ink);font-size:14px}
 .tabs{display:flex;gap:6px}
 .tabs button{border:1px solid var(--line);background:#faf8f4;border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer;min-height:32px}
+.tabs button.hl{background:var(--acc);color:#fff;border-color:var(--acc);font-weight:700}
+.tabs button.hl:hover{background:#13939f}
 .tabs button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .rail{display:flex;gap:12px;overflow-x:auto;scrollbar-width:none;padding:2px 2px 6px;scroll-snap-type:x proximity}
 .rail::-webkit-scrollbar{display:none}
@@ -124,7 +126,7 @@ button{font:inherit;color:inherit}
 .toast.on{opacity:1}
 </style>
   <section class="list" aria-label="회차 목록">
-    <div class="lh"><b>회차를 조회수 순으로</b><div class="tabs" role="group" aria-label="프로그램 선택"><button type="button" class="on" data-f="all">전체 13</button><button type="button" data-f="실화탐사대">실화탐사대 11</button><button type="button" data-f="PD수첩">PD수첩 2</button></div></div>
+    <div class="lh"><b>회차를 조회수 순으로</b><div class="tabs" role="group" aria-label="프로그램 선택"><button type="button" class="hl" id="hl">▶ 현장 하이라이트</button><button type="button" class="on" data-f="all">전체 13</button><button type="button" data-f="실화탐사대">실화탐사대 11</button><button type="button" data-f="PD수첩">PD수첩 2</button></div></div>
     <div class="rail" id="rail"></div>
   </section>
 </div>
@@ -220,8 +222,9 @@ button{font:inherit;color:inherit}
     rt.classList.remove('swap');void rt.offsetWidth;rt.classList.add('swap');
     if(scroll)$('rf').scrollIntoView({behavior:'smooth',block:'center'})};
   rail.addEventListener('click',ev=>{const a=ev.target.closest('.ep');if(!a)return;ev.preventDefault();const i=items.findIndex(x=>x&&x[4]===a.dataset.y);show(i,true,true)});
+  $('hl').onclick=()=>show(0,true,true);
   $('rprev').onclick=()=>show(cur-1,true,false);$('rnext').onclick=()=>show(cur+1,true,false);
-  document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));draw(b.dataset.f);const e=items[cur];rail.querySelectorAll('.ep').forEach(a=>a.classList.toggle('sel',!!e&&a.dataset.y===e[4]))});
+  document.querySelectorAll('.tabs button[data-f]').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button[data-f]').forEach(x=>x.classList.toggle('on',x===b));draw(b.dataset.f);const e=items[cur];rail.querySelectorAll('.ep').forEach(a=>a.classList.toggle('sel',!!e&&a.dataset.y===e[4]))});
   const count=(el,to,suffix,ms)=>{const t0=performance.now(),step=t=>{const p=Math.min(1,(t-t0)/ms),e=1-Math.pow(1-p,3);el.firstChild.nodeValue=fmt(Math.round(to*e));if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
   document.querySelectorAll('.nums strong').forEach(s=>count(s,+s.dataset.n,'',1400));
   setTimeout(()=>count($('big'),819044,'',1800),600);
