@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>황준호 영상 PD 포트폴리오</title>
+<meta name="claude:search" content="영상 PD 포트폴리오 홈페이지의 시작 화면. 밝은 바탕의 헤드라인 아래로 필름 스트립이 오목하게 휘어지며 흘러가고, 필름 칸마다 직접 만든 영상의 하이라이트가 재생된다. 필름 칸을 누르면 그 영상을 크게 볼 수 있다. 심플하고 세련된 쇼릴 랜딩 페이지.">
+<link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion: a showreel landing page, bright, calm, assured
+   IDEA   a strip of 35mm film running through a headline, each frame playing one of the works
+   PICTURE the curved film strip in 3D, frames playing their highlights, edge to edge like real film
+   COLOUR warm paper white, ink black, the film's own black, one sea-teal accent from the TORETUGA logo film
+   TYPE   Pretendard for the voice, Noto Serif KR for the one soft accent word
+   LAYOUT nav on top, headline line one, the film, headline line two, a quiet bottom row */
+:root{color-scheme:light;--bg:#f3f1ec;--ink:#3b2b21;--mute:#7c6f64;--line:#dcd8d0;--acc:#0f7f8a}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Pretendard",system-ui,sans-serif;letter-spacing:-.01em;overflow:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01s!important}}
+</style>
+</head>
+<body>
+<style>
+.page{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:clamp(14px,2.2vh,24px) clamp(16px,3vw,40px)}
+.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:-.02em}
+.logo img{width:30px;height:30px}
+.logo small{display:block;font-weight:500;font-size:11.5px;color:var(--mute);letter-spacing:.06em}
+.pill{display:flex;gap:2px;background:#e7e4dd;border-radius:999px;padding:4px}
+.pill a{padding:7px 16px;border-radius:999px;font-size:14px;font-weight:500;color:#4a4540}
+.pill a.on{background:var(--ink);color:var(--bg)}
+.pill a:hover:not(.on){background:#dcd8d0}
+.cta{justify-self:end;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 18px;border-radius:999px;background:var(--acc);color:#fff;font-size:14px;font-weight:600}
+.cta:hover{background:#0b6670}
+.meta{display:flex;justify-content:space-between;gap:12px;margin-top:clamp(14px,3vh,34px);font-size:12.5px;color:var(--mute);letter-spacing:.04em;font-variant-numeric:tabular-nums}
+@media(max-width:760px){.nav{grid-template-columns:1fr auto}.pill{display:none}.meta span:last-child{display:none}}
+</style>
+<div class="page">
+  <header class="nav">
+    <a class="logo" href="#"><img src="img/mark.png" alt="TORETUGA 거북이 로고"><span>TORETUGA PICTURES<small>황준호 · 영상 PD</small></span></a>
+    <nav class="pill" aria-label="주요 메뉴"><a class="on" href="#">작품</a><a href="broadcast.html">방송</a><a href="about.html">소개</a><a href="contact.html">연락처</a></nav>
+    <a class="cta" href="contact.html">함께 만들기 ↗</a>
+  </header>
+
+<style>
+.stage{position:relative;display:grid;grid-template-rows:auto auto auto minmax(0,1fr) auto;justify-items:center;text-align:center;padding-top:clamp(10px,2.4vh,28px)}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:#f6dfb8;color:#7a4a17;font-size:13.5px;font-weight:600;opacity:0;animation:rise .9s .05s forwards}
+.badge i{width:7px;height:7px;border-radius:50%;background:#e0892c}
+.hl{margin:clamp(10px,1.8vh,18px) 0 0;font-weight:800;font-size:clamp(34px,5vw,72px);line-height:1.08;letter-spacing:-.045em;color:var(--ink);opacity:0;animation:rise 1.1s cubic-bezier(.2,.8,.2,1) .15s forwards}
+.hl em{font-style:normal;color:var(--acc)}
+.sub{margin:clamp(8px,1.4vh,14px) 0 0;color:var(--mute);font-size:clamp(14px,1.2vw,17px);max-width:40em;opacity:0;animation:rise 1s .35s forwards}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.reel{position:relative;width:calc(100% + 2 * clamp(16px,3vw,40px));margin:0 calc(-1 * clamp(16px,3vw,40px));height:100%;min-height:180px;perspective:1000px;perspective-origin:50% 40%;z-index:2}
+.fr{all:unset;position:absolute;left:50%;top:50%;width:var(--fw);height:calc(var(--fw) * .5625 + 34px);margin-left:calc(var(--fw) / -2);margin-top:calc((var(--fw) * .5625 + 34px) / -2);background:#1a1715;padding:17px 0;cursor:pointer;will-change:transform}
+.fr::before,.fr::after{content:"";position:absolute;left:0;right:0;height:9px;background:repeating-linear-gradient(90deg,transparent 0 7px,#efebe3 7px 17px,transparent 17px 24px)}
+.fr::before{top:4px}.fr::after{bottom:4px}
+.fr video,.fr img,.fr .tc{display:block;width:calc(100% - 6px);margin:0 3px;height:100%;object-fit:cover;background:#2a2724}
+.fr .tc{display:grid;place-content:center;color:#f2ede4;font-weight:700;font-size:calc(var(--fw) * .075);line-height:1.25;padding:8px;background:linear-gradient(135deg,#2c2925,#151311)}
+.fr .tc small{display:block;font-weight:500;font-size:calc(var(--fw) * .045);color:#b9b1a5;margin-top:6px}
+.fr .lb{position:absolute;left:8px;bottom:22px;max-width:calc(100% - 16px);padding:3px 9px;border-radius:999px;background:rgba(255,255,255,.92);color:#2a1f18;font-size:12px;font-weight:700;opacity:0;transform:translateY(4px);transition:.25s;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fr:hover .lb,.fr:focus-visible .lb{opacity:1;transform:none}
+.fr:focus-visible{outline:2px solid var(--acc);outline-offset:4px}
+.play{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px;border-radius:50%;background:rgba(255,255,255,.85);box-shadow:0 10px 30px rgba(40,25,10,.25);z-index:300;pointer-events:none;display:grid;place-items:center}
+.play::before{content:"";border-left:16px solid var(--ink);border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:5px}
+.note{position:absolute;font-family:"Nanum Pen Script",cursive;font-size:clamp(20px,1.9vw,28px);color:#6a4a34;line-height:1.05;z-index:3;pointer-events:none}
+.note svg{position:absolute;width:56px;height:46px;fill:none;stroke:#6a4a34;stroke-width:2;stroke-linecap:round}
+.n1{right:clamp(16px,6vw,110px);top:clamp(70px,14vh,130px);transform:rotate(8deg)}
+.n1 svg{left:-40px;top:40px;transform:rotate(15deg)}
+.n2{left:calc(50% + 110px);bottom:clamp(4px,1vh,12px);transform:rotate(-4deg)}
+.n2 svg{left:-62px;top:-6px}
+.n3{left:clamp(16px,6vw,110px);top:clamp(80px,16vh,150px);transform:rotate(-8deg)}
+.cta2{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 24px;border-radius:999px;background:var(--acc);color:#fff;font-weight:700;font-size:15px;box-shadow:0 10px 24px -10px rgba(15,127,138,.7);margin:clamp(6px,1.2vh,14px) 0 0;position:relative;z-index:3}
+.cta2:hover{background:#0b6670}
+.foot{display:flex;justify-content:space-between;gap:12px;font-size:12.5px;color:var(--mute);padding-top:8px;font-variant-numeric:tabular-nums}
+.foot b{color:var(--ink);font-weight:700}
+.foot sup{font-size:10px;color:var(--mute);margin-left:2px}
+@media(max-width:760px){.note{display:none}.play{display:none}}
+</style>
+  <main class="stage">
+    <span class="badge"><i></i>방송 9년 · 70편+ 제작 · AI 영상 PD</span>
+    <h1 class="hl">현장에서 건진 이야기를<br><em>끝까지 보게</em> 만듭니다</h1>
+    <p class="sub">PD수첩·실화탐사대의 기획·편집 경험에 AI 영상과 모션그래픽을 더했습니다.</p>
+    <div class="reel" id="reel" aria-label="작품 필름"><span class="play" aria-hidden="true"></span></div>
+    <a class="cta2" href="works.html" id="cta2">작품 전체 보기 →</a>
+    <div class="note n3" aria-hidden="true">직접 기획하고<br>찍고, 편집했어요</div>
+    <div class="note n1" aria-hidden="true">필름을 누르면<br>바로 재생!<svg viewBox="0 0 56 46"><path d="M50 4 C30 6 14 18 8 40"/><path d="M8 40 L4 30 M8 40 L17 34"/></svg></div>
+  </main>
+  <footer class="foot">
+    <span id="clock">서울</span>
+    <span>TORETUGA PICTURES · 황준호</span>
+    <span><b>작품</b><sup>(12)</sup></span>
+  </footer>
+</div>
+
+<style>
+dialog{border:0;padding:0;background:transparent;width:min(1100px,92vw);max-height:92vh;overflow:visible}
+dialog.v{width:min(420px,88vw)}
+dialog::backdrop{background:rgba(243,241,236,.92);backdrop-filter:blur(6px)}
+.dh{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:12px}
+.dh b{display:block;font-size:clamp(20px,2.2vw,28px);letter-spacing:-.03em}
+.dh small{color:var(--mute);font-size:13px}
+.dh button{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;font-size:20px}
+dialog video{display:block;width:100%;max-height:80vh;background:#000;border-radius:8px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 18px;border-radius:999px;font-size:14px;opacity:0;transition:.3s;pointer-events:none;z-index:9}
+.toast.on{opacity:1}
+</style>
+<dialog id="dlg" aria-label="영상 보기"><div class="dh"><div><b id="dt"></b><small id="dm"></small></div><button type="button" id="dx" aria-label="닫기">×</button></div><video id="dv" controls playsinline></video><img id="di" alt="" style="display:none;width:100%;max-height:80vh;object-fit:contain;border-radius:8px;background:#fff"></dialog>
+<div class="toast" id="toast" role="status">시작 화면 시안이에요 · 확인 후 이어서 만들어요</div>
+
+<script>
+{
+  const W=[
+    {id:"turtle",t:"TORETUGA PICTURES",m:"로고 모션 · 2026 · 0:30"},
+    {id:"jinsu",t:"진수",m:"AI 호러 단편 · 2026 · 1:57"},
+    {id:"kiturami",t:"도둑도 못 참는 따뜻함",m:"AI 숏폼 · 귀뚜라미보일러 · 2026 · 0:17",vert:true},
+    {id:"mbc",t:"실화탐사대 · PD수첩",m:"방송 현장 하이라이트",link:"broadcast"},
+    {id:"asan",t:"생명이 향한 곳",m:"AI 홍보 영상 · 서울아산병원 · 2026 · 0:43"},
+    {id:"board",t:"서울아산병원 스토리보드",m:"일러스트레이터 · 40초 광고 8컷 · 2026",img:true},
+    {id:"onsen",t:"국내 온천 여행 지도",m:"3D 지도 모션 · 2026 · 1:32"},
+    {id:"intro1",t:"인트로 1",m:"쉐입 모션 인트로 · 애프터 이펙트 · 0:08"},
+    {id:"xmas",t:"메리 크리스마스",m:"그래픽 모션 · 2026 · 0:30"},
+    {id:"info",t:"자기소개 인포그래픽",m:"일러스트레이터 · VIDEO PD · 2026",img:true},
+    {id:"butterfly",t:"나비",m:"3D 공간 연출 · 2026 · 0:15"},
+    {id:"intro2",t:"인트로 2",m:"모션 인트로 · 애프터 이펙트 · 0:20"}
+  ];
+  const $=id=>document.getElementById(id),reel=$('reel');
+  reel.insertAdjacentHTML('beforeend',W.map((w,i)=>`<button class="fr" type="button" data-i="${i}" aria-label="${w.t} 보기">${w.card?`<span class="tc">실화탐사대<br>PD수첩<small>메인 PD 11편 · 누적 약 400만 회</small></span>`:w.img?`<img src="img/${w.id}.jpg" alt="">`:`<video src="v/${w.id}.mp4" poster="img/${w.id}.jpg" muted loop playsinline autoplay preload="auto"></video>`}<span class="lb">${w.t}</span></button>`).join(''));
+  const frs=[...reel.querySelectorAll('.fr')];
+  let fw=260,off=0,last=performance.now(),speed=26,hover=false;
+  const size=()=>{fw=Math.max(140,Math.min(320,reel.clientWidth*.18,(reel.clientHeight-20)/.88));reel.style.setProperty('--fw',fw+'px')};
+  new ResizeObserver(size).observe(reel);size();
+  const tick=now=>{
+    const dt=Math.min(64,now-last);last=now;if(!hover)off+=speed*dt/1000;
+    const S=fw,T=S*frs.length,vw=reel.clientWidth,half=T/2;
+    frs.forEach((f,i)=>{
+      let u=((i*S+off)%T+T)%T-half;const n=u/half;
+      const x=u*.98,z=Math.pow(Math.abs(n),1.6)*fw*1.6-fw*.2,ry=-n*30,y=0;
+      f.style.transform=`translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,${z.toFixed(1)}px) rotateY(${ry.toFixed(2)}deg)`;
+      f.style.opacity=Math.max(0,Math.min(1,(1-Math.abs(n))*7)).toFixed(2);
+      f.style.zIndex=String(100+Math.round(Math.abs(n)*100));
+    });
+    requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+  reel.addEventListener('pointerenter',()=>hover=true);reel.addEventListener('pointerleave',()=>hover=false);
+  let dx0=null,off0=0,dragged=false;
+  reel.style.cursor='grab';reel.style.touchAction='pan-y';reel.addEventListener('dragstart',e=>e.preventDefault());
+  reel.addEventListener('pointerdown',e=>{if(e.button!==0)return;dx0=e.clientX;off0=off;dragged=false});
+  addEventListener('pointermove',e=>{if(dx0===null)return;const d=e.clientX-dx0;if(Math.abs(d)>6){dragged=true;reel.style.cursor='grabbing';hover=true}if(dragged)off=off0+d});
+  addEventListener('pointerup',e=>{if(dx0===null)return;dx0=null;reel.style.cursor='grab';if(e.pointerType!=='mouse')hover=false;setTimeout(()=>dragged=false,0)});
+  reel.addEventListener('click',e=>{if(dragged){e.preventDefault();e.stopImmediatePropagation()}},true);
+
+  const dlg=$('dlg'),dv=$('dv'),di=$('di'),toast=$('toast');let tt;
+  const soon=e=>{e&&e.preventDefault();toast.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('on'),2400)};
+  reel.addEventListener('click',e=>{const b=e.target.closest('.fr');if(!b)return;const w=W[+b.dataset.i];
+    location.href=(w.link||w.id)+'.html';return;
+    $('dt').textContent=w.t;$('dm').textContent=w.m;dlg.classList.toggle('v',!!w.vert);
+    if(w.img){dv.style.display='none';di.style.display='block';di.src=`img/${w.id}-full.jpg`;di.alt=w.t}else{di.style.display='none';dv.style.display='block';dv.poster=`img/${w.id}.jpg`;dv.src=`full/${w.id}.mp4`}
+    dlg.showModal?dlg.showModal():dlg.setAttribute('open','');if(!w.img)dv.play().catch(()=>{})});
+  const close=()=>{dv.pause();dv.removeAttribute('src');dv.load();if(dlg.open)dlg.close()};
+  $('dx').addEventListener('click',close);dlg.addEventListener('close',()=>{dv.pause()});dlg.addEventListener('click',e=>{if(e.target===dlg)close()});
+  document.querySelectorAll('[data-soon],#cta').forEach(a=>a.addEventListener('click',soon));
+  const fmt=new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false});const clk=()=>{$('clock').textContent=`서울 ${fmt.format(new Date())} · 제작 70편+`};
+  clk();setInterval(clk,1000);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>소개 · 황준호 포트폴리오</title>
+<meta name="claude:search" content="영상 PD 황준호의 소개 페이지. 방송부에서 시작해 PD수첩·실화탐사대를 거쳐 AI 영상과 모션그래픽까지 해온 길을 한 문장과 경력 연표로 보여준다.">
+<link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.css" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap" rel="stylesheet">
+<style>
+/* VOICE  a broadcast PD's record, stated plainly and proudly
+   IDEA   every episode is a take: the slate that opens it carries title, date and how many people watched
+   PICTURE one big chalk-black slate for the top episode, a row of smaller slates ranked by views
+   COLOUR same paper, brown ink and teal as the start page; slate black with chalk white
+   TYPE   Pretendard; tabular figures for counts; Nanum Pen Script for one note
+   LAYOUT nav; headline and three numbers left, the big slate right; ranked slates along the bottom */
+:root{color-scheme:light;--bg:#f3f1ec;--ink:#3b2b21;--mute:#7c6f64;--line:#dcd6cc;--acc:#0f7f8a;--slate:#1f1c1a;--chalk:#f1ece2}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Pretendard",system-ui,sans-serif;letter-spacing:-.01em;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-duration:.01s!important}}
+.page{min-height:100vh;row-gap:clamp(10px,2vh,22px);display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:clamp(12px,2.4vh,26px);padding:clamp(14px,2.2vh,24px) clamp(16px,3vw,40px)}
+.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px;letter-spacing:-.02em}
+.logo img{width:30px;height:30px}
+.logo small{display:block;font-weight:500;font-size:11.5px;color:var(--mute);letter-spacing:.06em}
+.pill{display:flex;gap:2px;background:#e7e4dd;border-radius:999px;padding:4px}
+.pill a{padding:7px 16px;border-radius:999px;font-size:14px;font-weight:500;color:#4a4540}
+.pill a.on{background:var(--ink);color:var(--bg)}
+.cta{justify-self:end;display:inline-flex;align-items:center;min-height:40px;padding:8px 18px;border-radius:999px;background:var(--acc);color:#fff;font-size:14px;font-weight:600}
+@media(max-width:760px){.nav{grid-template-columns:1fr auto}.pill{display:none}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="nav">
+    <a class="logo" href="index.html"><img src="img/mark.png" alt="TORETUGA 거북이 로고"><span>TORETUGA PICTURES<small>황준호 · 영상 PD</small></span></a>
+    <nav class="pill" aria-label="주요 메뉴"><a href="index.html">작품</a><a href="broadcast.html">방송</a><a class="on" href="about.html">소개</a><a href="contact.html">연락처</a></nav>
+    <a class="cta" href="contact.html">함께 만들기 ↗</a>
+  </header>
+<style>
+.ab{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:center}
+.eb{font-size:13px;font-weight:600;letter-spacing:.2em;color:var(--mute)}
+.say{word-break:keep-all;margin:14px 0 18px;font-size:clamp(28px,min(3.2vw,6.2vh),52px);font-weight:800;letter-spacing:-.045em;line-height:1.28}
+.say mark{background:linear-gradient(transparent 58%,#bfe3e4 58%);color:inherit;padding:0 .08em;background-size:0 100%;background-repeat:no-repeat;animation:hl .9s cubic-bezier(.3,.8,.3,1) forwards}
+.say mark:nth-of-type(2){animation-delay:.5s}.say mark:nth-of-type(3){animation-delay:1s}
+@keyframes hl{to{background-size:100% 100%}}
+.say em{font-style:normal;color:var(--acc)}
+.sub{word-break:keep-all;margin:0 0 20px;font-size:clamp(15px,1.25vw,18px);color:#54443a;max-width:34em}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:#faf8f4;border:1px solid var(--line);font-size:14px;font-weight:600}
+.chips b{color:var(--acc);font-size:12px;letter-spacing:.1em}
+/* stacked photos */
+.stack{position:relative;height:min(62vh,520px);min-height:380px}
+.ph{position:absolute;background:#fffdf9;padding:10px 10px 38px;border-radius:6px;box-shadow:0 26px 50px -26px rgba(50,30,15,.55);transition:transform .45s cubic-bezier(.2,.8,.2,1),z-index 0s;opacity:0;animation:drop .8s cubic-bezier(.2,.8,.2,1) forwards}
+.ph img{display:block;width:100%;height:100%;object-fit:cover;border-radius:3px}
+.ph figcaption{position:absolute;left:12px;right:12px;bottom:6px;text-align:left!important;font-family:"Nanum Pen Script",cursive;font-size:22px;color:#5b3f2c;text-align:center;white-space:nowrap}
+.ph.a{width:40%;height:50%;left:0;top:30%;--r:-7deg;animation-delay:.2s}
+.ph.b{width:40%;height:46%;right:0;top:4%;--r:6deg;animation-delay:.35s}
+.ph.me{width:38%;height:80%;left:31%;top:12%;--r:-1.5deg;z-index:3;background:#f0ece4;animation-delay:.5s}
+.ph.me figcaption{text-align:center!important}
+.ph.me img{object-fit:cover;object-position:top;background:#e9e4f2}
+.ph:hover{transform:rotate(0) translateY(-10px) scale(1.03)!important;z-index:5}
+@keyframes drop{from{opacity:0;transform:rotate(calc(var(--r) * 2)) translateY(40px)}to{opacity:1;transform:rotate(var(--r))}}
+.tape{position:absolute;top:-12px;left:50%;width:70px;height:22px;transform:translateX(-50%) rotate(-4deg);background:rgba(191,227,228,.8)}
+/* career line */
+.line{border-top:1px solid var(--line);padding-top:14px}
+.lh{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-bottom:12px}
+.lh b{color:var(--ink);font-size:14px}
+.car{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0;list-style:none;margin:0;padding:0}
+.car li{position:relative;padding:14px 10px 0 0;border-top:2px solid #cfc7bb;font-size:14px;font-weight:700;line-height:1.35;letter-spacing:-.02em}
+.car li::before{content:"";position:absolute;top:-6px;left:0;width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid #b8ab98}
+.car li.on{border-top-color:var(--acc)}
+.car li.on::before{background:var(--acc);border-color:var(--acc)}
+.car sup{font-size:11px;font-weight:600;color:var(--acc);margin-left:3px;letter-spacing:0}
+.car small{display:block;font-weight:500;color:var(--mute);font-size:12.5px;margin-top:3px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 18px;border-radius:999px;font-size:14px;opacity:0;transition:.3s;pointer-events:none;z-index:9}
+.toast.on{opacity:1}
+@media(max-width:900px){.ab{grid-template-columns:minmax(0,1fr)}.car{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}}
+</style>
+  <main class="ab">
+    <section aria-label="소개">
+      <div class="eb">ABOUT · 황준호</div>
+      <h1 class="say">초등학교 방송부에서 시작해 <mark>PD수첩과 실화탐사대</mark>까지 왔습니다. 이제 <mark>병원과 기업의 이야기</mark>를 <em>끝까지 보게</em> 만들고 싶습니다.</h1>
+      <p class="sub">9년 동안 시사교양 현장에서 기획·취재·촬영·편집을 직접 해왔고, 지금은 AI 영상과 애프터 이펙트·일러스트까지 더했습니다. 촬영부터 업로드까지 혼자서도 끝까지 책임지는 PD예요.</p>
+      <div class="chips"><span><b>01</b>구성력</span><span><b>02</b>관찰력</span><span><b>03</b>책임감</span></div>
+    </section>
+    <div class="stack" aria-label="사진">
+      <figure class="ph a"><span class="tape"></span><img src="p/about/w1.jpg" alt="AI 단편 진수의 한 장면"><figcaption>AI 단편, 진수</figcaption></figure>
+      <figure class="ph b"><span class="tape"></span><img src="p/about/w2.jpg" alt="국내 온천 여행 지도 모션그래픽 장면"><figcaption>지도도 직접!</figcaption></figure>
+      <figure class="ph me"><span class="tape"></span><img src="p/about/me.jpg" alt="마이크를 든 황준호 일러스트 자화상"><figcaption>제가 그린 저예요 :)</figcaption></figure>
+    </div>
+  </main>
+  <section class="line" aria-label="경력">
+    <div class="lh"><b>걸어온 길</b><span>2018 — 2026</span></div>
+    <ol class="car">
+      <li>JTBC 스포트라이트<sup>18</sup><small>AD</small></li>
+      <li>아리랑 TV<sup>19</sup><small>카메라 어시스턴트</small></li>
+      <li>MBC PD수첩<sup>19–21</sup><small>조연출 (AD)</small></li>
+      <li>MBC PD수첩<sup>21–23</sup><small>PD 입봉</small></li>
+      <li>MBC 실화탐사대<sup>23–24</sup><small>메인 PD (선인장미디어)</small></li>
+      <li>MBC PD수첩<sup>24–26</sup><small>PD</small></li>
+      <li class="on">AI Worker 과정<sup>26</sup><small>AI 영상 · AE · 일러스트</small></li>
+    </ol>
+  </section>
+</div>
+<style>
+.letter{padding:clamp(60px,10vh,110px) clamp(16px,3vw,40px) 20px}
+.lt{text-align:center;margin-bottom:clamp(40px,7vh,70px)}
+.lt small{font-size:13px;letter-spacing:.24em;color:var(--mute);font-weight:600}
+.lt h2{margin:12px auto 0;max-width:20em;font-size:clamp(28px,3.2vw,46px);font-weight:800;letter-spacing:-.045em;line-height:1.3;word-break:keep-all}
+.lt h2 mark{background:linear-gradient(transparent 60%,#bfe3e4 60%);color:inherit}
+.cv{display:grid;grid-template-columns:minmax(160px,.32fr) minmax(0,1fr);gap:clamp(20px,4vw,70px);padding:clamp(30px,5vh,50px) 0;border-top:1px solid var(--line)}
+.cl{position:sticky;top:24px;align-self:start;display:grid;gap:6px}
+.cl span{font-size:13px;font-weight:700;color:var(--acc);letter-spacing:.14em}
+.cl b{font-size:clamp(20px,1.8vw,26px);letter-spacing:-.03em}
+.cb{max-width:46em}
+.cb h2{margin:0 0 18px;font-size:clamp(24px,2.4vw,34px);font-weight:800;letter-spacing:-.04em;line-height:1.3;word-break:keep-all}
+.cb p{margin:0 0 16px;font-size:16.5px;line-height:1.85;color:#4a392d;word-break:keep-all}
+.sx{display:grid;gap:14px;margin:0 0 20px}
+.sx article{background:#faf8f4;border:1px solid var(--line);border-radius:18px;padding:20px 22px}
+.sx em{font-style:normal;font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--acc)}
+.sx h3{margin:6px 0 8px;font-size:18px;letter-spacing:-.03em;line-height:1.4;word-break:keep-all}
+.sx p{margin:0;font-size:15px;line-height:1.8}
+.end{margin:clamp(30px,6vh,60px) clamp(16px,3vw,40px) 40px;padding:clamp(28px,4vw,50px);border-radius:26px;background:#e9e5dc;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.end h2{margin:0;font-size:clamp(26px,3vw,42px);font-weight:800;letter-spacing:-.04em;line-height:1.2}
+.end a{display:inline-flex;align-items:center;min-height:48px;padding:10px 24px;border-radius:999px;background:var(--acc);color:#fff;font-weight:700}
+.end .hn{font-family:"Nanum Pen Script",cursive;font-size:26px;color:#6a4a34;display:block;margin-top:6px}
+@media(max-width:800px){.cv{grid-template-columns:1fr}.cl{position:static}}
+</style>
+<section class="letter" aria-label="자기소개서">
+  <div class="lt"><small>자기소개서</small><h2><mark>9년의 현장 경험</mark>, 70편 이상의 제작 노하우로 콘텐츠의 가치를 높이는 영상 PD</h2></div>
+<section class="cv"><div class="cl"><span>01</span><b>지원 동기</b></div><div class="cb"><h2>이야기의 힘을 영상의 가치로</h2><p>약 9년간 방송 현장에서 70편이 넘는 프로그램 제작에 참여하며 취재, 인터뷰, 촬영, 편집에 이르기까지 영상 제작의 전 과정을 경험했습니다. 그 과정에서 어떤 소재를 발굴하고 어떻게 연출하고 구성하느냐에 따라 시청자의 관심과 몰입도가 달라진다는 것을 배웠습니다.</p><p>메인 PD로 제작한 MBC 실화탐사대 ‘신이라 불린 남자의 정체’에서는 복잡한 수법으로 어르신들을 현혹하는 인물을 10시간에 걸쳐 인터뷰하며 사실관계를 파악했습니다. 방대한 취재 내용을 바탕으로 사건의 핵심을 선별하고, 시청자가 복잡한 사건의 전개와 인물의 행동을 쉽게 이해할 수 있도록 영상을 구성했습니다. 해당 콘텐츠는 유튜브에서 약 80만 회의 조회수를 기록했고, 어려운 소재도 효과적인 기획과 연출을 통해 대중의 관심을 이끌어낼 수 있다는 것을 느꼈습니다.</p><p>이러한 경험을 쌓으며 방송 프로그램을 넘어 다양한 플랫폼과 형식의 영상 콘텐츠를 기획하고 제작하는 일에 관심을 갖게 되었습니다. 방송 현장에서 쌓아온 기획력과 연출력, 스토리텔링 역량을 바탕으로 콘텐츠의 목적과 타깃에 적합한 영상을 제작하고, 시청자의 관심과 공감을 이끌어내는 영상 PD로 활동하고자 입사 지원했습니다.</p></div></section><section class="cv"><div class="cl"><span>02</span><b>쌓아온 역량</b></div><div class="cb"><h2>경험의 폭을 넓히며 쌓아온 제작 역량</h2><p>대학교 재학 중 방송미디어교육센터 조교로 근무하며 전국 약 300명의 고등학생이 참여한 ‘방송영상공연예술캠프’의 운영을 총괄했습니다. 행사 홍보를 위한 포스터와 팸플릿 제작부터 촬영 장비 및 강의 관리, 참가 학생들의 이동을 위한 버스 대절까지 세부적인 업무를 챙겼습니다. 이후 캠프에 참여했던 학생들이 제가 재학 중인 대학에 진학하는 모습을 보며 행사의 기획과 운영이 누군가의 진로 선택에 긍정적인 영향을 줄 수 있다는 것을 느꼈습니다.</p><p>또한 참여형 다큐멘터리 ‘아일랜드’를 제작하며 4박 5일간 무인도에서 생활한 경험이 있습니다. 열악한 환경 속에서 집을 짓고 장어를 잡으며 일상에서는 접하기 어려운 장면들을 촬영했고, 제한된 환경에서 어떤 소재와 연출 방식으로 시청자의 흥미를 이끌어낼 수 있을지 고민했습니다. 이러한 고민을 담아 완성한 작품은 시사회에서 좋은 호응을 얻었습니다.</p><p>최근에는 영상콘텐츠 제작과정을 통해 기존의 프리미어 프로 활용 역량에 더해 애프터 이펙트, 일러스트레이터, AI 활용 기술을 배우며 영상 표현의 폭을 넓혔습니다. 감각적인 결과물을 제작하는 동료 수강생들의 작업을 보며 부족한 부분을 파악하고, 수업 이후에도 자습과 반복 실습을 통해 새로운 제작 기술을 익혔습니다.</p><p>이러한 경험을 통해 쌓은 기획력과 제작 현장에 대한 이해, 새로운 표현 방식에 대한 탐구 자세는 다양한 소재를 발굴하고 차별화된 영상 콘텐츠를 기획·제작하는 데 도움이 될 것입니다.</p></div></section><section class="cv"><div class="cl"><span>03</span><b>업무상 강점</b></div><div class="cb"><h2>콘텐츠를 완성하는 구성력, 관찰력 그리고 책임감</h2>
+<div class="sx">
+<article><em>01 구성력</em><h3>첫째, 방대한 자료 속에서 핵심 메시지를 선별하고 효과적으로 전달하는 구성 능력입니다.</h3><p>MBC PD수첩 ‘트럼프는 왜?’의 방송을 3일 앞두고 프롤로그와 에필로그 편집을 맡았습니다. 제한된 시간 안에 이란의 피해 상황과 미국의 공격 배경, 국제사회에 미칠 영향 등 주요 내용을 선별하고, 시청자가 사건의 흐름을 빠르게 이해할 수 있도록 영상을 구성했습니다. 메시지에 적합한 컷을 선택하고 강조 효과를 적용했으며, 추가 CG와 자막 작업을 의뢰해 전달력을 높였습니다. 그 결과 기존 2분 30초로 예정됐던 프롤로그가 3분 30초 분량으로 확대되어 최종 방송에 반영되었습니다.</p></article>
+<article><em>02 관찰력</em><h3>둘째, 현장의 특성을 파악하고 콘텐츠에 필요한 장면을 포착하는 관찰력입니다.</h3><p>MBC PD수첩 ‘환자 표류, 의료체계는 붕괴하는가’ 제작 당시 고려대학교 안암병원 응급실에서 며칠간 오전 6시부터 자정까지 의료진을 밀착 취재했습니다. 의료진과 신뢰를 쌓으며 현장을 파악했고, 심정지 환자 발생으로 응급의학과 전문의가 긴급하게 이동하는 순간에는 의료진의 동선을 방해하지 않으면서 상황에 맞는 질문과 촬영을 이어갔습니다. 해당 장면은 응급실의 긴박함과 의료진의 대응 과정을 생생하게 전달하며 프로그램 중반부의 몰입도를 높이는 장면으로 활용되었습니다.</p></article>
+<article><em>03 책임감</em><h3>셋째, 문제를 회피하지 않고 끝까지 해결하는 책임감입니다.</h3><p>조연출로 근무하던 당시 색보정팀과의 소통 오류로 방송 영상의 컷이 한 프레임씩 밀리는 문제가 발생했던 경험이 있습니다. 같은 문제가 반복되지 않도록 누구보다 일찍 출근해 사전 준비를 마치고, 협업팀과 작업 진행 상황을 공유하며 최종 결과물까지 꼼꼼하게 확인했습니다. 꾸준히 업무에 임한 결과 다시 신뢰를 얻었고, PD로 입봉한 것은 물론 여러 프로그램으로부터 이직 제안도 받을 수 있었습니다.</p></article>
+</div><p>이러한 영상 구성 능력과 현장에 대한 관찰력, 결과물을 끝까지 책임지는 자세를 바탕으로 기획부터 연출, 촬영, 편집까지 제작 전반을 주도하며 완성도 높은 콘텐츠를 만들어내는 영상 PD가 되겠습니다.</p></div></section><section class="cv"><div class="cl"><span>04</span><b>입사 후 포부</b></div><div class="cb"><h2>시청자의 관심을 넘어 공감까지 이끄는 영상 PD</h2><p>방송 현장에서 일하며 좋은 콘텐츠는 시청자가 궁금해하는 이야기를 전달할 때 가치를 갖는다는 것을 배웠습니다. MBC 실화탐사대 ‘나는 경찰에게 이용당했다’ 편을 제작하며 마약 수사 과정에서 피해자가 수사 실적을 위한 수단으로 이용됐다는 의혹을 취재했습니다. 피해자의 이야기와 경찰 측의 입장을 확인하고, 사건의 쟁점과 피해자 보호의 필요성이 효과적으로 전달될 수 있도록 콘텐츠를 제작했습니다. 해당 영상은 유튜브에서 약 60만 회의 조회수와 1,800여 개의 댓글을 기록했으며, 이후 다른 프로그램의 제작진으로부터 두 차례에 걸쳐 취재 내용과 후속 취재 구성에 관한 문의를 받기도 했습니다. 이를 통해 콘텐츠가 시청자의 관심을 넘어 공감과 사회적 반응까지 이끌어낼 수 있다는 것을 경험했습니다.</p><p>입사 후 1년 이내에는 기업의 콘텐츠 제작 방향과 주요 타깃, 플랫폼별 특성을 파악하고 기존의 방송 제작 경험을 적극적으로 활용하겠습니다. 또한 모션그래픽과 AI를 활용한 영상 제작 기술, 트렌드를 꾸준히 학습하며 연출 방식과 영상 표현의 폭을 넓혀 제작 효율성과 완성도를 높이겠습니다.</p><p>입사 3년 후에는 시청자의 반응과 콘텐츠 성과를 분석하고, 이를 바탕으로 새로운 소재와 영상 콘셉트를 주도적으로 제안하겠습니다. 기획부터 연출, 촬영, 편집까지 제작 전반을 체계적으로 관리하며 차별화된 콘텐츠를 발굴하고 제작하는 데 기여하겠습니다.</p><p>궁극적으로 방송 현장에서 쌓아온 기획력과 스토리텔링 역량에 변화하는 미디어 환경에 대한 이해를 더해, 메시지를 효과적으로 전달하고 시청자의 관심과 공감을 이끌어내는 영상 PD가 되겠습니다.</p></div></section>
+</section>
+<div class="end"><div><h2>이야기가 필요한 순간,<br>연락 주세요</h2><span class="hn">답장은 빠르게 드려요!</span></div><a href="contact.html">연락처 보기 →</a></div>
+<div class="toast" id="toast" role="status">준비 중인 메뉴예요</div>
+<script>
+{
+  const toast=document.getElementById('toast');let tt;
+  document.querySelectorAll('[data-soon]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();toast.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('on'),2200)}));
+}
+</script>
+<!-- nav-help -->
+<style>
+.nh{position:fixed;left:clamp(12px,2vw,24px);bottom:clamp(12px,2vw,24px);z-index:50;display:flex;gap:6px;padding:5px;border-radius:999px;background:rgba(243,241,236,.92);backdrop-filter:blur(8px);border:1px solid #dcd6cc;box-shadow:0 14px 30px -18px rgba(40,25,10,.5)}
+.nh a,.nh button{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:8px 15px;border-radius:999px;border:0;background:transparent;font:600 14px/1 "Pretendard",system-ui,sans-serif;color:#3b2b21;cursor:pointer;text-decoration:none}
+.nh a{background:#3b2b21;color:#f3f1ec}
+.nh button:hover{background:#e7e4dd}
+.nh a:hover{background:#0f7f8a}
+.nh img{width:18px;height:18px;filter:invert(1)}
+</style>
+<nav class="nh" aria-label="이동 도우미"><button type="button" id="nhb">← 뒤로</button><a href="index.html"><img src="img/mark.png" alt="">처음 화면</a></nav>
+<script>document.getElementById('nhb').onclick=()=>{if(history.length>1&&document.referrer)history.back();else location.href='index.html'}</script>
+</body>
+</html>
