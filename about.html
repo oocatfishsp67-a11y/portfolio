@@ -133,6 +133,44 @@ button{font:inherit;color:inherit}
 .end .hn{font-family:"Nanum Pen Script",cursive;font-size:26px;color:#6a4a34;display:block;margin-top:6px}
 @media(max-width:800px){.cv{grid-template-columns:1fr}.cl{position:static}}
 </style>
+<style>
+.rec{isolation:isolate;margin:clamp(50px,9vh,100px) clamp(16px,3vw,40px) 0;padding:clamp(26px,4vw,56px);border-radius:28px;background:#e9e5dc;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.rec .k{font-size:13px;letter-spacing:.22em;color:var(--acc);font-weight:700}
+.rec blockquote{margin:14px 0 18px;font-size:clamp(24px,2.6vw,38px);font-weight:800;letter-spacing:-.04em;line-height:1.38;word-break:keep-all;position:relative}
+.rec blockquote::before{content:"\201C";position:absolute;left:-.1em;top:-.55em;font-size:2.6em;color:#bfe3e4;z-index:-1;line-height:1}
+.rec blockquote mark{background:linear-gradient(transparent 60%,#bfe3e4 60%);color:inherit}
+.rec .who{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.rec .who b{font-size:17px}
+.rec .who span{font-size:14px;color:var(--mute)}
+.rec ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.rec li{background:#faf8f4;border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:15px;line-height:1.6;word-break:keep-all}
+.rec li em{font-style:normal;font-weight:800;color:var(--acc);margin-right:6px}
+.recdoc{all:unset;cursor:zoom-in;display:block;justify-self:center;width:min(100%,420px);background:#fff;padding:10px;border-radius:8px;box-shadow:0 34px 60px -30px rgba(40,25,10,.6);transform:rotate(2deg);transition:transform .3s}
+.recdoc:hover{transform:rotate(0) scale(1.02)}
+.recdoc:focus-visible{outline:2px solid var(--acc);outline-offset:4px}
+.recdoc img{display:block;width:100%}
+.recdoc span{display:block;text-align:center;font-family:"Nanum Pen Script",cursive;font-size:22px;color:#6a4a34;margin-top:8px}
+#recd{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh}
+#recd::backdrop{background:rgba(25,18,12,.88)}
+#recd img{display:block;max-width:96vw;max-height:94vh;border-radius:6px}
+#recd button{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;font-size:18px;cursor:pointer}
+@media(max-width:860px){.rec{grid-template-columns:1fr}}
+</style>
+<section class="rec" aria-label="추천서">
+  <div>
+    <span class="k">RECOMMENDATION · 추천서</span>
+    <blockquote>업무의 내용과 형식이 바뀌더라도 <mark>황준호 PD의 능력은 변함없이 발휘될 수 있을 것</mark>으로 생각합니다.</blockquote>
+    <div class="who"><b>한학수</b><span>MBC 시사교양국장 (前 PD수첩 팀장) · 2026년 6월</span></div>
+    <ul>
+      <li><em>집요함</em>핵심 관계자를 직접 찾아가 반복해서 질문하며 사실관계를 끝까지 확인</li>
+      <li><em>현장 대응</em>'환자 표류' 편에서 수일간 병원에 상주하며 위기 상황에도 침착하게 취재를 이어감</li>
+      <li><em>성실함</em>돋보이는 성실함과 높은 성취 욕구, 집중력. PD수첩이 성과를 낸 이유</li>
+    </ul>
+  </div>
+  <button type="button" class="recdoc" id="recb" aria-label="추천서 원본 크게 보기"><img src="p/about/rec.jpg" alt="MBC 시사교양국장 한학수 추천서" loading="lazy"><span>원본 보기 ⤢</span></button>
+</section>
+<dialog id="recd"><img src="p/about/rec-full.jpg" alt="MBC 시사교양국장 한학수 추천서 원본"><button type="button" id="recx" aria-label="닫기">✕</button></dialog>
+<script>{const d=document.getElementById('recd');document.getElementById('recb').onclick=()=>d.showModal();document.getElementById('recx').onclick=()=>d.close();d.onclick=e=>{if(e.target===d)d.close()}}</script>
 <section class="letter" aria-label="자기소개서">
   <div class="lt"><small>자기소개서</small><h2><mark>9년의 현장 경험</mark>, 70편 이상의 제작 노하우로 콘텐츠의 가치를 높이는 영상 PD</h2></div>
 <section class="cv"><div class="cl"><span>01</span><b>지원 동기</b></div><div class="cb"><h2>이야기의 힘을 영상의 가치로</h2><p>약 9년간 방송 현장에서 70편이 넘는 프로그램 제작에 참여하며 취재, 인터뷰, 촬영, 편집에 이르기까지 영상 제작의 전 과정을 경험했습니다. 그 과정에서 어떤 소재를 발굴하고 어떻게 연출하고 구성하느냐에 따라 시청자의 관심과 몰입도가 달라진다는 것을 배웠습니다.</p><p>메인 PD로 제작한 MBC 실화탐사대 ‘신이라 불린 남자의 정체’에서는 복잡한 수법으로 어르신들을 현혹하는 인물을 10시간에 걸쳐 인터뷰하며 사실관계를 파악했습니다. 방대한 취재 내용을 바탕으로 사건의 핵심을 선별하고, 시청자가 복잡한 사건의 전개와 인물의 행동을 쉽게 이해할 수 있도록 영상을 구성했습니다. 해당 콘텐츠는 유튜브에서 약 80만 회의 조회수를 기록했고, 어려운 소재도 효과적인 기획과 연출을 통해 대중의 관심을 이끌어낼 수 있다는 것을 느꼈습니다.</p><p>이러한 경험을 쌓으며 방송 프로그램을 넘어 다양한 플랫폼과 형식의 영상 콘텐츠를 기획하고 제작하는 일에 관심을 갖게 되었습니다. 방송 현장에서 쌓아온 기획력과 연출력, 스토리텔링 역량을 바탕으로 콘텐츠의 목적과 타깃에 적합한 영상을 제작하고, 시청자의 관심과 공감을 이끌어내는 영상 PD로 활동하고자 입사 지원했습니다.</p></div></section><section class="cv"><div class="cl"><span>02</span><b>쌓아온 역량</b></div><div class="cb"><h2>경험의 폭을 넓히며 쌓아온 제작 역량</h2><p>대학교 재학 중 방송미디어교육센터 조교로 근무하며 전국 약 300명의 고등학생이 참여한 ‘방송영상공연예술캠프’의 운영을 총괄했습니다. 행사 홍보를 위한 포스터와 팸플릿 제작부터 촬영 장비 및 강의 관리, 참가 학생들의 이동을 위한 버스 대절까지 세부적인 업무를 챙겼습니다. 이후 캠프에 참여했던 학생들이 제가 재학 중인 대학에 진학하는 모습을 보며 행사의 기획과 운영이 누군가의 진로 선택에 긍정적인 영향을 줄 수 있다는 것을 느꼈습니다.</p><p>또한 참여형 다큐멘터리 ‘아일랜드’를 제작하며 4박 5일간 무인도에서 생활한 경험이 있습니다. 열악한 환경 속에서 집을 짓고 장어를 잡으며 일상에서는 접하기 어려운 장면들을 촬영했고, 제한된 환경에서 어떤 소재와 연출 방식으로 시청자의 흥미를 이끌어낼 수 있을지 고민했습니다. 이러한 고민을 담아 완성한 작품은 시사회에서 좋은 호응을 얻었습니다.</p><p>최근에는 영상콘텐츠 제작과정을 통해 기존의 프리미어 프로 활용 역량에 더해 애프터 이펙트, 일러스트레이터, AI 활용 기술을 배우며 영상 표현의 폭을 넓혔습니다. 감각적인 결과물을 제작하는 동료 수강생들의 작업을 보며 부족한 부분을 파악하고, 수업 이후에도 자습과 반복 실습을 통해 새로운 제작 기술을 익혔습니다.</p><p>이러한 경험을 통해 쌓은 기획력과 제작 현장에 대한 이해, 새로운 표현 방식에 대한 탐구 자세는 다양한 소재를 발굴하고 차별화된 영상 콘텐츠를 기획·제작하는 데 도움이 될 것입니다.</p></div></section><section class="cv"><div class="cl"><span>03</span><b>업무상 강점</b></div><div class="cb"><h2>콘텐츠를 완성하는 구성력, 관찰력 그리고 책임감</h2>
