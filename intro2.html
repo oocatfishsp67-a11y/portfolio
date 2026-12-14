@@ -103,10 +103,10 @@ body{overflow-x:hidden}
 @media(max-width:900px){.sm{grid-template-columns:minmax(0,1fr)}}
 </style>
   <main class="sm">
-    <div class="film"><span class="fn">TORETUGA 35 ▸ 09</span><div class="scr"><video src="full/intro2.mp4" poster="img/intro2.jpg" controls muted autoplay loop playsinline preload="auto"></video></div></div>
+    <div class="film"><span class="fn">TORETUGA 35 ▸ 10</span><div class="scr"><video src="full/intro2.mp4" poster="img/intro2.jpg" controls muted autoplay loop playsinline preload="auto"></video></div></div>
     <section class="info" aria-label="작품 정보">
       <div class="crumb"><span>작품</span><span>/</span><b>애프터 이펙트</b><span>/</span><span>모션 인트로</span></div>
-      <h1>인트로 2<sup>(09)</sup></h1>
+      <h1>인트로 2<sup>(10)</sup></h1>
       <div class="tags"><span class="a">모션 인트로</span><span>인포그래픽 스타일</span><span>2026 · 0:20</span><span>16:9</span></div>
       <p class="log">가는 선과 원, 차트 조각이 하나씩 그려지며 채워지는 <em>인포그래픽 스타일 인트로</em>입니다. 정보 영상의 오프닝으로 쓸 수 있게 만들었습니다.</p>
       <dl class="cr">
@@ -130,7 +130,7 @@ body{overflow-x:hidden}
 <script>
 {
   const $=id=>document.getElementById(id);
-  const O=[["turtle", "TORETUGA PICTURES"], ["jinsu", "진수"], ["kiturami", "도둑도 못 참는 따뜻함"], ["asan", "생명이 향한 곳"], ["onsen", "국내 온천 여행 지도"], ["xmas", "메리 크리스마스"], ["butterfly", "나비"], ["intro1", "인트로 1"], ["info", "자기소개 인포그래픽"]];
+  const O=[["turtle", "TORETUGA PICTURES"], ["jinsu", "진수"], ["kiturami", "도둑도 못 참는 따뜻함"], ["asan", "생명이 향한 곳"], ["aj", "아정당 1분 광고"], ["onsen", "국내 온천 여행 지도"], ["xmas", "메리 크리스마스"], ["butterfly", "나비"], ["intro1", "인트로 1"], ["info", "자기소개 인포그래픽"]];
   $('ostrip').innerHTML=O.map(o=>`<a href="${o[0]}.html"><img src="img/${o[0]}.jpg" alt="" loading="lazy"><span>${o[1]}</span></a>`).join('');
   if($('zb')){$('zb').onclick=()=>$('zd').showModal();$('zc').onclick=()=>$('zd').close();$('zd').onclick=e=>{if(e.target===$('zd'))$('zd').close()}}
   const toast=$('toast');let tt;

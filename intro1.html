@@ -103,10 +103,10 @@ body{overflow-x:hidden}
 @media(max-width:900px){.sm{grid-template-columns:minmax(0,1fr)}}
 </style>
   <main class="sm">
-    <div class="film"><span class="fn">TORETUGA 35 ▸ 08</span><div class="scr"><video src="full/intro1.mp4" poster="img/intro1.jpg" controls muted autoplay loop playsinline preload="auto"></video></div></div>
+    <div class="film"><span class="fn">TORETUGA 35 ▸ 09</span><div class="scr"><video src="full/intro1.mp4" poster="img/intro1.jpg" controls muted autoplay loop playsinline preload="auto"></video></div></div>
     <section class="info" aria-label="작품 정보">
       <div class="crumb"><span>작품</span><span>/</span><b>애프터 이펙트</b><span>/</span><span>쉐입 모션</span></div>
-      <h1>인트로 1<sup>(08)</sup></h1>
+      <h1>인트로 1<sup>(09)</sup></h1>
       <div class="tags"><span class="a">쉐입 모션</span><span>인트로</span><span>2026 · 0:08</span><span>16:9</span></div>
       <p class="log">주황·빨강·분홍 원이 박자에 맞춰 터지고 겹치며 포트폴리오의 시작을 알리는 <em>8초 쉐입 모션 인트로</em>입니다.</p>
       <dl class="cr">
@@ -130,7 +130,7 @@ body{overflow-x:hidden}
 <script>
 {
   const $=id=>document.getElementById(id);
-  const O=[["turtle", "TORETUGA PICTURES"], ["jinsu", "진수"], ["kiturami", "도둑도 못 참는 따뜻함"], ["asan", "생명이 향한 곳"], ["onsen", "국내 온천 여행 지도"], ["xmas", "메리 크리스마스"], ["butterfly", "나비"], ["board", "서울아산병원 스토리보드"], ["info", "자기소개 인포그래픽"]];
+  const O=[["turtle", "TORETUGA PICTURES"], ["jinsu", "진수"], ["kiturami", "도둑도 못 참는 따뜻함"], ["asan", "생명이 향한 곳"], ["aj", "아정당 1분 광고"], ["onsen", "국내 온천 여행 지도"], ["xmas", "메리 크리스마스"], ["butterfly", "나비"], ["board", "서울아산병원 스토리보드"], ["info", "자기소개 인포그래픽"]];
   $('ostrip').innerHTML=O.map(o=>`<a href="${o[0]}.html"><img src="img/${o[0]}.jpg" alt="" loading="lazy"><span>${o[1]}</span></a>`).join('');
   if($('zb')){$('zb').onclick=()=>$('zd').showModal();$('zc').onclick=()=>$('zd').close();$('zd').onclick=e=>{if(e.target===$('zd'))$('zd').close()}}
   const toast=$('toast');let tt;

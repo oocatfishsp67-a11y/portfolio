@@ -106,7 +106,7 @@ body{overflow-x:hidden}
     <button class="pic" type="button" id="zb" aria-label="자기소개 인포그래픽 크게 보기"><img src="img/info-full.jpg" alt="VIDEO PD 자기소개 인포그래픽 일러스트"><span>누르면 크게 볼 수 있습니다 ⤢</span></button>
     <section class="info" aria-label="작품 정보">
       <div class="crumb"><span>작품</span><span>/</span><b>일러스트</b><span>/</span><span>인포그래픽</span></div>
-      <h1>자기소개<br>인포그래픽<sup>(11)</sup></h1>
+      <h1>자기소개<br>인포그래픽<sup>(12)</sup></h1>
       <div class="tags"><span class="a">일러스트</span><span>인포그래픽</span><span>2026</span><span>Illustrator</span></div>
       <p class="log">'VIDEO PD — My Story, My Skill, My Next Move'. 방송부 시절부터 PD수첩, 그리고 다음 목표까지 <em>제 이야기를 한 장의 그림</em>으로 그렸습니다.</p>
       <dl class="cr">
@@ -130,7 +130,7 @@ body{overflow-x:hidden}
 <script>
 {
   const $=id=>document.getElementById(id);
-  const O=[["jinsu", "진수"], ["kiturami", "도둑도 못 참는 따뜻함"], ["asan", "생명이 향한 곳"], ["onsen", "국내 온천 여행 지도"], ["xmas", "메리 크리스마스"], ["butterfly", "나비"], ["intro1", "인트로 1"], ["intro2", "인트로 2"], ["board", "서울아산병원 스토리보드"]];
+  const O=[["jinsu", "진수"], ["kiturami", "도둑도 못 참는 따뜻함"], ["asan", "생명이 향한 곳"], ["aj", "아정당 1분 광고"], ["onsen", "국내 온천 여행 지도"], ["xmas", "메리 크리스마스"], ["butterfly", "나비"], ["intro1", "인트로 1"], ["intro2", "인트로 2"], ["board", "서울아산병원 스토리보드"]];
   $('ostrip').innerHTML=O.map(o=>`<a href="${o[0]}.html"><img src="img/${o[0]}.jpg" alt="" loading="lazy"><span>${o[1]}</span></a>`).join('');
   if($('zb')){$('zb').onclick=()=>$('zd').showModal();$('zc').onclick=()=>$('zd').close();$('zd').onclick=e=>{if(e.target===$('zd'))$('zd').close()}}
   const toast=$('toast');let tt;

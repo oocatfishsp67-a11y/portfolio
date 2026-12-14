@@ -275,7 +275,7 @@ button{font:inherit;color:inherit}
   $('snd').addEventListener('click',()=>{if(v.muted||v.paused){v.muted=false;v.currentTime=0;v.play().catch(()=>{});$('snd').textContent='일시정지'}else{v.pause();$('snd').textContent='이어서 재생'}});
   const fit=()=>{$('film').style.width='fit-content';return;const top=document.querySelector('.main').getBoundingClientRect().top,h=innerHeight-top-parseFloat(getComputedStyle(document.querySelector('.page')).paddingBottom)-34;$('film').style.width=Math.max(220,Math.min(innerWidth*.34,(h-12)*9/16+44))+'px'};
   addEventListener('resize',fit);addEventListener('load',fit);fit();
-  const O=[["turtle", "TORETUGA PICTURES"], ["jinsu", "진수"], ["onsen", "국내 온천 여행 지도"], ["xmas", "메리 크리스마스"], ["butterfly", "나비"], ["intro1", "인트로 1"], ["intro2", "인트로 2"], ["board", "서울아산병원 스토리보드"], ["info", "자기소개 인포그래픽"]];
+  const O=[["turtle", "TORETUGA PICTURES"], ["jinsu", "진수"], ["aj", "아정당 1분 광고"], ["onsen", "국내 온천 여행 지도"], ["xmas", "메리 크리스마스"], ["butterfly", "나비"], ["intro1", "인트로 1"], ["intro2", "인트로 2"], ["board", "서울아산병원 스토리보드"], ["info", "자기소개 인포그래픽"]];
   $('ostrip').innerHTML=O.map(o=>`<a href="${o[0]}.html"><img src="img/${o[0]}.jpg" alt="" loading="lazy"><span>${o[1]}</span></a>`).join('');
   const toast=$('toast');let tt;
   document.querySelectorAll('[data-soon]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();toast.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('on'),2200)}));
