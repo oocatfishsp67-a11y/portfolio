@@ -75,11 +75,11 @@ button{font:inherit;color:inherit}
   <main class="ct">
     <section aria-label="연락처">
       <div class="eb">CONTACT · 황준호</div>
-      <h1>함께 만들 이야기가 있다면,<br><em>먼저 연락 주세요</em></h1>
+      <h1>함께 만들 이야기가 있다면,<br><em>먼저 연락 주십시오</em></h1>
       <div class="row"><div><small>이메일</small><a class="v" href="mailto:0moblie0@naver.com">0moblie0@naver.com</a></div><button class="cp" type="button" data-c="0moblie0@naver.com">복사</button></div>
       <div class="row"><div><small>전화</small><a class="v" href="tel:01051531649">010-5153-1649</a></div><button class="cp" type="button" data-c="010-5153-1649">복사</button></div>
       <div class="row"><div><small>활동 지역</small><span class="v">서울 전역, 경기도 하남 · 구리 가능</span></div></div>
-      <span class="hn">답장은 빠르게 드려요!</span>
+      <span class="hn">답장은 빠르게 드립니다</span>
       <div class="go"><a href="index.html">작품 보러 가기 →</a><a href="broadcast.html">방송 경력</a><a href="about.html">자기소개서</a></div>
     </section>
     <aside class="card" aria-label="지원 분야">
@@ -90,13 +90,13 @@ button{font:inherit;color:inherit}
     </aside>
   </main>
 </div>
-<div class="toast" id="toast" role="status">복사했어요</div>
+<div class="toast" id="toast" role="status">복사했습니다</div>
 <script>
 {
   const t=document.getElementById('toast');let tt;
   const show=m=>{t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2000)};
-  document.querySelectorAll('.cp').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.c);show('복사했어요: '+b.dataset.c)}catch(e){show(b.dataset.c)}});
-  document.querySelectorAll('[data-soon]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();show('준비 중인 메뉴예요')}));
+  document.querySelectorAll('.cp').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.c);show('복사했습니다: '+b.dataset.c)}catch(e){show(b.dataset.c)}});
+  document.querySelectorAll('[data-soon]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();show('준비 중인 메뉴입니다')}));
 }
 </script>
 <!-- nav-help -->
